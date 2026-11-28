@@ -7,8 +7,8 @@
   </p>
 
   <p align="center">
-    <a href="https://github.com/DexterDevKH/DTLite/releases"><img src="https://img.shields.io/github/v/release/DexterDevKH/DTLite?color=E36678&label=Latest%20Release&style=for-the-badge" alt="Latest Release"/></a>
-    <a href="https://github.com/DexterDevKH/DTLite/actions/workflows/main_url.yml"><img src="https://img.shields.io/github/actions/workflow/status/DexterDevKH/DTLite/main_url.yml?branch=main&label=Build%20Status&style=for-the-badge" alt="Build Status"/></a>
+    <a href="https://github.com/Dexter-DevKH/DTLite/releases"><img src="https://img.shields.io/github/v/release/Dexter-DevKH/DTLite?color=E36678&label=Latest%20Release&style=for-the-badge" alt="Latest Release"/></a>
+    <a href="https://github.com/Dexter-DevKH/DTLite/actions/workflows/main_url.yml"><img src="https://img.shields.io/github/actions/workflow/status/Dexter-DevKH/DTLite/main_url.yml?branch=main&label=Build%20Status&style=for-the-badge" alt="Build Status"/></a>
     <img src="https://img.shields.io/badge/iOS-14.0%2B-34C759?style=for-the-badge&logo=apple&logoColor=white" alt="iOS 14+"/>
     <img src="https://img.shields.io/badge/Installed%20Name-DexTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="App Name: DexTube"/>
   </p>
